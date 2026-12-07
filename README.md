@@ -14,7 +14,7 @@
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**RESOLV360**](https://github.com/Tarun-Uppal/resolv360) · [live](https://tsec-sem-3-fsj-project.vercel.app) | Warranty-claim platform: consumers file claims, companies track them to resolution. Role-based dashboards, OTP + Google login, Postgres RLS. | React 19 · Vite · Tailwind · Supabase |
+| [**RESOLV360**](https://github.com/Tarun-Uppal/TSEC-SEM3-FSJ-PROJECT) · [live](https://tsec-sem-3-fsj-project.vercel.app) | Warranty-claim platform: consumers file claims, companies track them to resolution. Role-based dashboards, OTP + Google login, Postgres RLS. | React 19 · Vite · Tailwind · Supabase |
 | [**Message Blaster**](https://github.com/Tarun-Uppal/Message-Blaster) | Desktop app that sends personalised WhatsApp messages and attachments to a contact list from Excel. | Python · PyQt5 · Selenium · pandas |
 | **Lekha** | Sales ledger for small businesses with Tally-style keyboard navigation. | React · Supabase |
 | [**Mini-Python**](https://github.com/Tarun-Uppal/Mini-Python) | Small CLI tools I reuse in bigger projects — email automation, speech recognition, Excel reading, colour detection. | Python |
